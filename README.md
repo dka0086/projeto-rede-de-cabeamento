@@ -2,7 +2,7 @@
 
 > Projeto final de DCA3702 (Algoritmos e Estrutura de Dados II, UFRN).
 
-**Página interativa** → `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/` **FALTA**
+**Página interativa** → `https://dka0086.github.io/projeto-rede-de-cabeamento/docs/index.html` **FALTA**
 **Vídeo de apresentação (até 15 min)** → `https://youtu.be/LINK-DO-VIDEO` **FALTA**
 
 <!-- Depois de tirar o print do mapa 3D, salve em docs/img/previa.png e remova as marcas de comentário:
