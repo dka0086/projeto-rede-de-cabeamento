@@ -13,7 +13,7 @@
 
 | Nome completo | Matrícula | Participação no trabalho |
 | --- | --- | --- |
-| Getúlio Faria Segundo | 20230071870 | Código e Apresentação |
+| Getúlio Faria Segundo | 20230071870 | Notebook e Apresentação |
 | Petrus César Nascimento Melo | 20260000752 | Apresentação |
 
 ## O problema
