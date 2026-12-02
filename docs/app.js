@@ -85,7 +85,7 @@
 
   async function iniciar() {
     try {
-      const resp = await fetch("dados.json");
+      const resp = await fetch("data/dados.json");
       if (!resp.ok) throw new Error("HTTP " + resp.status);
       dados = await resp.json();
     } catch (e) {
