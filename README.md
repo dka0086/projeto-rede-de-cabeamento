@@ -43,14 +43,14 @@ Os números abaixo vêm do `projeto.ipynb` e devem ser copiados da execução fi
 
 | Medida | Valor | Onde aparece no notebook |
 | --- | --- | --- |
-| Nós e arestas do grafo de vias | **PREENCHER** | 
-| Número de prédios conectados | **PREENCHER** | 
-| Custo da rede pelas ruas, somando as ligações | **PREENCHER** m |
-| Custo da rede pelas ruas, contando cada trecho uma vez | **PREENCHER** m | 
-| Custo da rede em linha reta (ideal, impossível de instalar) | **PREENCHER** m | 
-| Razão rede pelas ruas / linha reta | **PREENCHER** x | 
-| Nós visitados, em média: Dijkstra e A\* | **PREENCHER** | 
-| Ligações examinadas pelo Kruskal | **PREENCHER**, com **PREENCHER** aceitas | 
+| Nós e arestas do grafo de vias | 2970 nós, 7041 arestas dirigidas e 4224 arestas não dirigidas | 
+| Número de prédios conectados | 80 | 
+| Custo da rede pelas ruas, somando as ligações | 24310.0 m |
+| Custo da rede pelas ruas, contando cada trecho uma vez | 22473.3 m | 
+| Custo da rede em linha reta (ideal, impossível de instalar) | 15525.3 m | 
+| Razão rede pelas ruas / linha reta | 1.45 x | 
+| Nós visitados, em média: Dijkstra e A\* | 1370 e 514 | 
+| Ligações examinadas pelo Kruskal | 410, com 79 aceitas | 
 
 Depois de preencher, escreva aqui em uma ou duas frases o que os números mostram (por exemplo, quanto a rede pelas ruas é mais cara que a linha reta e quanto o A\* economiza).
 
