@@ -52,12 +52,14 @@ Os números abaixo vêm do `projeto.ipynb` e devem ser copiados da execução fi
 | Nós visitados, em média: Dijkstra e A\* | 1370 e 514 | 
 | Ligações examinadas pelo Kruskal | 410, com 79 aceitas | 
 
-Depois de preencher, escreva aqui em uma ou duas frases o que os números mostram (por exemplo, quanto a rede pelas ruas é mais cara que a linha reta e quanto o A\* economiza).
+O algoritmo de Kruskal obtém uma árvore de conexão que tem um custo de aproximadamente 8.800 m a mais que a distância em linha reta entre os pontos, e a sensibilidade ao custo tende a diminuir à medida que mais pontos são escolhidos para serem ligados. Já o algoritmo A* manteve a quantidade de nós abaixo da diagonal, o que significa que menos nós foram visitados em comparação ao algoritmo de Dijkstra.
+<!--Depois de preencher, escreva aqui em uma ou duas frases o que os números mostram (por exemplo, quanto a rede pelas ruas é mais cara que a linha reta e quanto o A\* economiza).-->
 
 <!-- Prints sugeridos, em docs/img/:
 ![Rede de cabo sobre as ruas](docs/img/rede.png)
 ![Comparação de nós visitados](docs/img/astar.png)
 -->
+[Rede de cabo sobre as ruas](data/Imagem_3d.png)
 
 ### Como a rede é calculada
 
