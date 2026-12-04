@@ -103,14 +103,6 @@ python -m http.server 8000 --directory docs
 
 Para usar outra área, troque `LUGAR` (e o ponto de reserva `CENTRO_FALLBACK`) na seção 1 do notebook, apague o `grafo_lagoa_nova.graphml` e execute de novo.
 
-## Como publicar a página
-
-1. Envie o repositório para o GitHub.
-2. Abra **Settings → Pages**.
-3. Em **Build and deployment**, escolha **Deploy from a branch**, o ramo `main` e a pasta `/docs`.
-4. Aguarde cerca de um minuto e acesse o endereço mostrado na mesma tela.
-5. Atualize o link da página no topo deste README.
-
 ## Dados e licenças
 
 | Item | Origem | Licença |
