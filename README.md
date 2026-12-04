@@ -141,14 +141,3 @@ O uso de IA é permitido no projeto, desde que declarado. **Confirmar e completa
 | Claude (Anthropic), modelo `claude-sonnet-5-5` | Notebook `projeto.ipynb` | Geração do notebook (OSMnx, Dijkstra, Kruskal com union-find, A\*, sensibilidade, mapas folium e pydeck), com ajustes de tamanho e fundo dos mapas | Testado pela equipe no Colab; Kruskal próprio conferido contra o `nx.minimum_spanning_tree` executado corretamente no Colab, com correções a cada erro encontrado |
 | Claude (Anthropic), modelo `claude-sonnet-5-5` | Este README | Redação da primeira versão, a partir do README modelo da disciplina |  |
 | Claude (Anthropic), modelo `claude-sonnet-5-5` | Página web (`docs/index.html` e `docs/app.js`) | Geração da página com Leaflet e do Kruskal em JavaScript com animação | Testada em navegador com dados sintéticos, comparando custos e contagens com o Python;  |
-
-## Lista de conferência da entrega
-
-- [ ] README com nome completo dos integrantes e a divisão do trabalho
-- [ ] Notebook executado do zero, com as saídas visíveis
-- [ ] Todos os campos **PREENCHER** deste README resolvidos
-- [ ] Link da página web funcionando
-- [ ] Link do vídeo de até 15 minutos, com todos os integrantes e a câmera aberta
-- [ ] Declaração de uso de IA preenchida
-- [ ] Instruções para reproduzir os resultados conferidas em uma máquina limpa
-- [ ] Submissão feita com o link deste repositório
