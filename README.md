@@ -59,7 +59,10 @@ O algoritmo de Kruskal obtém uma árvore de conexão que tem um custo de aproxi
 ![Rede de cabo sobre as ruas](docs/img/rede.png)
 ![Comparação de nós visitados](docs/img/astar.png)
 -->
-[Rede de cabo sobre as ruas](data/Imagem_3d.png)
+![Rede de cabo sobre as ruas](data/Kruskal.png)
+![Sensibilidade ao custo em função da quantidade de pontos](data/grafico_sensibilidade.png)
+![Comparação Dijkstra e A*](data/Kruskal.png)
+![Visualização 3D](data/Imagem_3d.png)
 
 ### Como a rede é calculada
 
