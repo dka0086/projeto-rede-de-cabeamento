@@ -41,8 +41,8 @@ A página publicada em `docs/` roda inteira no navegador, sem servidor próprio.
 
 Os números abaixo vêm do `projeto.ipynb` e devem ser copiados da execução final (**Restart & Run All**). Nenhum valor foi preenchido de antemão.
 
-| Medida | Valor | Onde aparece no notebook |
-| --- | --- | --- |
+| Medida | Valor |
+| --- | --- | 
 | Nós e arestas do grafo de vias | 2970 nós, 7041 arestas dirigidas e 4224 arestas não dirigidas | 
 | Número de prédios conectados | 80 | 
 | Custo da rede pelas ruas, somando as ligações | 24310.0 m |
