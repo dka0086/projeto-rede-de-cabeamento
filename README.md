@@ -140,5 +140,5 @@ O uso de IA é permitido no projeto, desde que declarado. **Confirmar e completa
 | --- | --- | --- | --- |
 | Claude (Anthropic), modelo `claude-sonnet-5-5` | Escolha e modelagem do problema | Sugestão de problemas reais e explicação de por que Kruskal, e não Dijkstra ou A\*, resolve a rede mínima | Aplicado no notebook e avaliado pelo grupo |
 | Claude (Anthropic), modelo `claude-sonnet-5-5` | Notebook `projeto.ipynb` | Geração do notebook (OSMnx, Dijkstra, Kruskal com union-find, A\*, sensibilidade, mapas folium e pydeck), com ajustes de tamanho e fundo dos mapas | Testado pela equipe no Colab; Kruskal próprio conferido contra o `nx.minimum_spanning_tree` executado corretamente no Colab, com correções a cada erro encontrado |
-| Claude (Anthropic), modelo `claude-sonnet-5-5` | Este README | Redação da primeira versão, a partir do README modelo da disciplina |  |
+| Claude (Anthropic), modelo `claude-sonnet-5-5` | Este README | Redação da primeira versão, a partir do README modelo da disciplina | Lido pela equipe, complementado e corrigido onde necessário |
 | Claude (Anthropic), modelo `claude-sonnet-5-5` | Página web (`docs/index.html` e `docs/app.js`) | Geração da página com Leaflet e do Kruskal em JavaScript com animação | Testada em navegador com dados sintéticos, comparando custos e contagens com o Python;  |
