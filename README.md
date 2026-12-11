@@ -121,8 +121,7 @@ Para usar outra área, troque `LUGAR` (e o ponto de reserva `CENTRO_FALLBACK`) n
 | Fundo dos mapas | Esri (cinza claro) | Termos de uso da Esri; confirmar na publicação |
 | Código deste repositório | Getúlio Faria Segundo | MIT |
 
-A página usa o [Leaflet](https://leafletjs.com) 1.9.4 (licença BSD-2-Clause), carregado do cdnjs. **PREENCHER** com qualquer outra biblioteca que a equipe acrescentar.
-
+A página usa o [Leaflet](https://leafletjs.com) 1.9.4 (licença BSD-2-Clause), carregado do cdnjs. 
 ## Limitações
 
 - O cenário é hipotético: os prédios são reais, mas não há uma demanda ou obra de cabeamento comprovada.
