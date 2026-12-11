@@ -134,7 +134,7 @@ A página usa o [Leaflet](https://leafletjs.com) 1.9.4 (licença BSD-2-Clause), 
 
 ## Declaração de uso de IA
 
-O uso de IA é permitido no projeto, desde que declarado. **Confirmar e completar esta tabela com o que a equipe realmente fez e como revisou cada resultado.**
+O uso de IA é permitido no projeto, desde que declarado. 
 
 | Modelo | Etapa | Como foi usado | Como o resultado foi revisado |
 | --- | --- | --- | --- |
